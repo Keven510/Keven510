@@ -43,8 +43,11 @@
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Keven510&show_icons=true&theme=radical"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keven510&layout=compact&theme=radical"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Keven510&show_icons=true&theme=tokyonight&cache_seconds=1800" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keven510&layout=compact&theme=tokyonight&cache_seconds=1800" />
 </p>
 
 ---
@@ -85,11 +88,4 @@
 </p>
 ---
 
-<!-- GIF FINAL -->
-<p align="center">
-  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="300px">
-</p>
 
-<p align="center">
-⭐ Obrigado por visitar meu perfil!
-</p> 
