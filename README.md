@@ -1,16 +1,44 @@
-## Hi there 👋
+# 👋 Olá! Eu sou o Keven Lima
 
-<!--
-**Keven510/Keven510** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Técnico em Desenvolvimento de Sistemas (Senac DF)  
+💻 Apaixonado por tecnologia e programação  
+🚀 Em constante evolução na área de desenvolvimento  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Sobre mim
+
+Sou estudante do curso Técnico em Desenvolvimento de Sistemas no Senac DF, focado em aprender e evoluir constantemente na área de tecnologia.
+
+Tenho interesse em desenvolvimento de software, lógica de programação e criação de projetos práticos para aprimorar minhas habilidades.
+
+---
+
+## 🛠️ Tecnologias em aprendizado
+
+- 💻 HTML, CSS e JavaScript  
+- 🐍 Python  
+- ⚙️ Git e GitHub  
+- 🧩 Lógica de Programação  
+
+---
+
+## 📌 Objetivos
+
+- 🚀 Conquistar minha primeira oportunidade na área de tecnologia  
+- 📚 Evoluir como desenvolvedor  
+- 💡 Criar projetos úteis e inovadores  
+
+---
+
+## 📂 Projetos
+
+🔹 Em breve...
+
+---
+
+## 📫 Contato
+
+- GitHub: https://github.com/Keven510
+- Email: kevenb195@gmail.com
+- Telefone: 61 992317838 
