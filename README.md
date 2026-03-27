@@ -40,17 +40,6 @@
 
 ---
 
-## 📊 Estatísticas
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Keven510&show_icons=true&theme=tokyonight&cache_seconds=1800" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keven510&layout=compact&theme=tokyonight&cache_seconds=1800" />
-</p>
-
----
 
 ## 🚀 Objetivos
 
@@ -86,6 +75,6 @@
     <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github" />
   </a>
 </p>
----
+
 
 
